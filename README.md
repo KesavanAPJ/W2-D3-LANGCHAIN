@@ -38,8 +38,8 @@ Load data → Split into chunks → Embed → Store in vector DB → Retrieve �
 1. **Clone the repo**
 
    ```bash
-   git clone https://github.com/KesavanAPJ/langchain2.git
-   cd langchain2
+   git clone https://github.com/KesavanAPJ/W2-D3-LANGCHAIN.git
+   cd W2-D3-LANGCHAIN
    ```
 
 2. **Create and activate a virtual environment**
