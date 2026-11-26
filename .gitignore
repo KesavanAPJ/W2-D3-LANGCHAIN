@@ -1,0 +1,6 @@
+# Secrets - never commit the real key
+.env
+
+# Build output
+venv/
+my_store/

@@ -18,10 +18,10 @@ faiss-cpu
 # Used to compare embedding vectors (cosine similarity example)
 numpy
 
-# OpenAI: chat model for Chains + OpenAI embeddings option
+# Google: chat model for Chains + Google embeddings option
 # Needs an API key. Windows PowerShell:
-#   $env:OPENAI_API_KEY = "your-key-here"
-langchain-openai
+#   $env:Google_API_KEY = "your-key-here"
+langchain-google-genai
 
 # Tracking / tracing your app (07_LangSmith notebook)
 # Needs a LangSmith key + LANGSMITH_TRACING=true. Get a free key at smith.langchain.com
